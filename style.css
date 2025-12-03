@@ -1,0 +1,550 @@
+/* =========================
+  Estilos gerais
+========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Josefin Sans', sans-serif;
+  margin: 0;
+  background-color: #000000; /* Fundo geral do site */
+}
+
+/* =========================
+  Navbar - Cabeçalho
+========================= */
+.navbar {
+  background-color: #000000 !important; /* Fundo preto */
+  transition: background-color 0.3s ease;
+}
+
+.navbar .navbar-brand.logo {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.navbar .navbar-brand.logo span {
+  color: #ffffff;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  font-size: 1.1rem;
+  position: relative;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #0019fa;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar .nav-link:hover::after {
+  width: 80%;
+}
+
+.navbar .nav-link:hover {
+  color: #0019fa !important;
+}
+
+/* =========================
+  Hero / Background
+========================= */
+.background {
+  background-color: #000000; /* Fundo geral do site */
+  background-image: url(./img/background2.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: 80% top;
+  min-height: 100vh;
+  padding-top: 100px;
+}
+
+/* Hero text */
+.Main h1 {
+  color: #fff;
+  font-size: 75px;
+}
+
+.Main h1 span {
+  color: #ffffff;
+}
+
+.Main h3, .Main h4 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* =========================
+  Seções - Fundos
+========================= */
+#sobre {
+    background-color: #181818 !important; /* Fundo mais claro para "Sobre Mim" */
+}
+
+#habilidades,
+#Ferramentas,
+#projetos,
+#contato {
+    background-color: #000000 !important; /* Cinza escuro para as demais seções */
+}
+
+/* =========================
+  Cards de Habilidades / Ferramentas
+========================= */
+.card {
+  background-color: #222;
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.card i {
+  color: #0019fa;
+  text-shadow: none;
+}
+
+.card h5 {
+  margin-top: 15px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.card p {
+  color: #ffffff;
+  font-size: 0.95rem;
+  line-height: 1.4rem;
+}
+
+/* =========================
+   PROJETOS — VERSÃO AJUSTADA
+========================= */
+
+.projeto-card {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  height: 420px; /* AUMENTEI A ALTURA DO CARD */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+.projeto-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.55);
+}
+
+/* ===== Overlay fixa (texto) ===== */
+.projeto-card .overlay.fixed {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+
+  padding: 55px 28px 80px 28px; /* TEXTO MAIS PARA CIMA */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  background: linear-gradient(
+      to top,
+      rgba(0,0,0,0.95) 0%,
+      rgba(0,0,0,0.75) 40%,
+      rgba(0,0,0,0.15) 95%
+  );
+
+  color: #fff;
+}
+
+/* ===== Título ===== */
+.projeto-card .overlay.fixed h5 {
+  font-size: 1.5rem; /* MAIOR */
+  font-weight: 900;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== Descrição ===== */
+.projeto-card .overlay.fixed p {
+  font-size: 1.5rem; /* MAIOR */
+  line-height: 1.5;
+  color: #eaeaea;
+  font-weight: 00;
+  max-width: 90%;
+}
+
+/* ===== Hover opcional (caso use botões) ===== */
+.projeto-card .overlay.hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.projeto-card:hover .overlay.hover {
+  opacity: 1;
+}
+
+.projeto-card .overlay.hover a {
+  background: #fff;
+  color: #000;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* =========================
+  Botões personalizados
+========================= */
+.btn-primary {
+  background-color: #0019fa !important;
+  border-color: #0019fa !important;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0019fa!important;
+  border-color: #0019fa!important;
+}
+
+/* =========================
+  Seção Contato
+========================= */
+.contato-email {
+  background-color: #222;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.contato-email i {
+  color: #f2545b;
+}
+
+/* =========================
+  Rodapé
+========================= */
+footer {
+  background-color: #000 !important;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+/* =========================
+  Responsividade fina
+========================= */
+@media (max-width: 768px) {
+  .Main h1 {
+    font-size: 40px;
+  }
+
+  .Main h3 {
+    font-size: 18px;
+  }
+
+  .projeto-card {
+    height: 220px;
+  }
+}
+
+.card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Nome Principal */
+.nome-principal {
+  font-size: 90px;
+  font-weight: bold;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.nome-principal span {
+  color: #ffffff;
+}
+
+
+.projeto-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.2);
+  overflow: hidden;
+  position: relative;
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease;
+}
+
+.projeto-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Overlay agora sempre visível */
+.projeto-card .overlay.fixed {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.75); /* aumentei a opacidade de 0.65 para 0.75 */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  opacity: 1; /* sempre visível */
+  transform: translateY(0);
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); /* adiciona sombra ao texto */
+}
+
+
+.projeto-card .overlay.fixed h5 {
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.projeto-card .overlay.fixed p {
+  color: #ddd;
+  font-size: 0.9rem;
+}
+
+/* SEÇÃO DE CONTATO — DESIGN MODERNO */
+.contato-section {
+  background: #0d0d0d;
+  color: white;
+}
+
+.titulo-contato {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+}
+
+.contato-card {
+  background: #1a1a1a;
+  padding: 40px;
+  width: 650px;
+  max-width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s;
+}
+
+.contato-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.08);
+}
+
+.frase-contato {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.icones-contato {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.contato-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px 28px;
+  background: #111;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  width: 130px;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  border: 1px solid transparent;
+}
+
+.contato-item i {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.contato-item span {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.contato-item:hover {
+  background: #1f1f1f;
+  transform: translateY(-6px);
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* Cores individuais (opcional) */
+.contato-item:nth-child(1):hover i { color: #25D366; } /* WhatsApp */
+.contato-item:nth-child(2):hover i { color: #ffea00; } /* Email */
+.contato-item:nth-child(3):hover i { color: #E1306C; } /* Instagram */
+.contato-item:nth-child(4):hover i { color: #0A66C2; } /* LinkedIn */
+<div class="icones-contato">
+
+    <a href="https://wa.me/qr/PBV2Z3ELRQV5E1" target="_blank" class="contato-item">
+        <i class="fab fa-whatsapp"></i>
+        <span>WhatsApp</span>
+    </a>
+
+    <a href="mailto:kayquetavares8150@hotmail.com" class="contato-item">
+        <i class="fas fa-envelope"></i>
+        <span>E-mail</span>
+    </a>
+
+    <a href="https://www.instagram.com/kayquetavaress/" target="_blank" class="contato-item">
+        <i class="fab fa-instagram"></i>
+        <span>Instagram</span>
+    </a>
+
+    <a href="https://www.linkedin.com/in/kayque-tavares/" target="_blank" class="contato-item">
+        <i class="fab fa-linkedin"></i>
+        <span>LinkedIn</span>
+    </a>
+
+    <!-- 🔥 GitHub adicionado -->
+    <a href="https://github.com/kayquetavaress" target="_blank" class="contato-item">
+        <i class="fab fa-github"></i>
+        <span>GitHub</span>
+    </a>
+
+</div>
+
+/* ====== ANIMAÇÃO PARA OS PROJETOS ====== */
+
+.projeto-card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0px 0px 15px rgba(255,255,255,0.1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border 0.35s ease;
+  border: 2px solid rgba(255,255,255,0.05);
+  position: relative;
+}
+
+/* Glow ao redor */
+.projeto-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 25px rgba(138, 180, 255, 0.35);
+  border: 2px solid rgba(138, 180, 255, 0.4);
+}
+
+/* Fundo da imagem escurecendo */
+.projeto-card:hover .projeto-imagem {
+  filter: brightness(0.72);
+}
+
+/* Texto fica mais vivo no hover */
+.projeto-titulo, 
+.projeto-descricao {
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.projeto-card:hover .projeto-titulo {
+  color: #8ab4ff;
+  text-shadow: 0 0 8px rgba(138, 180, 255, 0.6);
+}
+
+.projeto-card:hover .projeto-descricao {
+  color: #c9d1d9;
+}
+
+/* Camada de brilho animada */
+.projeto-card::after {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+      180deg,
+      rgba(138, 180, 255, 0.3) 0%,
+      transparent 70%
+  );
+  transition: 0.5s ease;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.projeto-card:hover::after {
+  top: 0;
+  opacity: 1;
+}
+
+
+/* ====== TÍTULO MEUS PROJETOS ====== */
+
+#projetos h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;          /* aumenta bastante */
+  font-weight: 800;         /* deixa mais imponente */
+  letter-spacing: 1px;      /* separação bonita */
+  color: #ffffff;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+
+  /* efeito moderno */
+  background: linear-gradient(90deg, #aea5ff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ====== TÍTULOS DE SEÇÕES: HABILIDADES & FERRAMENTAS ====== */
+
+#habilidades h2,
+#Ferramentas h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;            /* título grande */
+    font-weight: 800;           /* forte e chamativo */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+
+    /* gradiente moderno igual ao "Meus Projetos" */
+    background: linear-gradient(90deg, #aea5ff, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
